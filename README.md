@@ -188,4 +188,4 @@ This project sits at the intersection of:
 
 ---
 
-<p align="center"><i>Built with ☁️ free compute, 🛰️ open satellite data, and 🧠 deep learning — zero cost, real-world impact.</i></p>
+<p align="center"><i>Built with ☁️ free compute, 🛰️ open satellite data, and 🧠 deep learning — zero cost, real-world impact.</i></p># mine-detection-satellite-dl
